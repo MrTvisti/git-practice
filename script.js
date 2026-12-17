@@ -3,4 +3,4 @@ function validate() {
 }
 function check() {
     return false;
-}
+}function JacksonSlnd() {...}
