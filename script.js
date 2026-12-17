@@ -3,4 +3,7 @@ function validate() {
 }
 function check() {
     return false;
-}function JacksonSlnd() {...}
+}
+function JacksonSlnd() {
+    return;
+}
